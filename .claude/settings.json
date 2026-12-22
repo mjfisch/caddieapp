@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(.env)",
+      "Read(.env.local)",
+      "Read(.env*.local)",
+      "Bash(git push*)",
+      "Bash(git reset --hard*)",
+      "Bash(git checkout --*)",
+      "Bash(rm -rf*)",
+      "Bash(npx vercel*)",
+      "Bash(vercel*)",
+      "Bash(*db:push*)",
+      "Bash(*db push*)",
+      "Bash(*migrate*)",
+      "Bash(*drizzle-kit push*)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/on-stop.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
