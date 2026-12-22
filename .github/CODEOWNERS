@@ -1,0 +1,4 @@
+# Protected CI, harness guardrails, and test suite
+/.github/ @mjfisch
+/.claude/ @mjfisch
+/tests/ @mjfisch
